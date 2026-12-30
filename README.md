@@ -27,6 +27,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Expected Value (Discrete Distribution)](https://www.tensortonic.com/problems/expected-value-discrete?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute the expected value of a discrete distribution from matched outcomes and normalized probabilities. |
 | [Matrix Transpose](https://www.tensortonic.com/problems/matrix-transpose?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement matrix transpose in NumPy without built-in transpose helpers, preserving rectangular shapes and the original input. |
 | [Max Pooling Forward](https://www.tensortonic.com/problems/maxpool-forward?utm_source=github&utm_medium=community&utm_campaign=solutions) | Apply 2D max pooling to a numeric matrix using a configurable square window and stride. |
+| [Mean, Median, Mode](https://www.tensortonic.com/problems/mean-median-mode?utm_source=github&utm_medium=community&utm_campaign=solutions) | Calculate the mean, median, and deterministic mode of a numeric collection, including tied frequencies. |
 | [Implement Softmax Function](https://www.tensortonic.com/problems/softmax-function?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement numerically stable softmax by shifting logits before exponentiation and normalizing probabilities. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/rssikdarji?utm_source=github&utm_medium=community&utm_campaign=solutions)
